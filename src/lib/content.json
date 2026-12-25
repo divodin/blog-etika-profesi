@@ -1,0 +1,1033 @@
+{
+ "meta": {
+  "title": "Tanggung Jawab Etis Profesional TI dan Platform Digital dalam Menekan Konten Ilegal: Sintesis Kajian Pornografi, Kesusilaan, dan Promosi Judi Online",
+  "titleHtml": "<strong>Tanggung Jawab Etis Profesional TI dan Platform Digital dalam Menekan Konten Ilegal: Sintesis Kajian Pornografi, Kesusilaan, dan Promosi Judi </strong><strong><em>Online</em></strong>",
+  "titleMain": "Tanggung Jawab Etis Profesional TI dan Platform Digital dalam Menekan Konten Ilegal",
+  "titleTail": "Sintesis Kajian Pornografi, Kesusilaan, dan Promosi Judi Online",
+  "titleEn": "Ethical Responsibility of IT Professionals and Digital Platforms in Suppressing Illegal Content: A Synthesis of Studies on Pornography, Decency, and Online Gambling Promotion",
+  "author": "Rizal Syarifudin",
+  "affiliation": "Program Studi Teknologi Informasi, Universitas Negeri Padang, Indonesia",
+  "email": "rizalsyarifudin480@gmail.com",
+  "dateISO": "2026-12-25",
+  "dateLabel": "25 Desember 2026",
+  "monthLabel": "Desember 2026",
+  "year": 2026,
+  "brand": "Etika Digital",
+  "keywords": {
+   "id": [
+    "etika profesi TI",
+    "konten ilegal",
+    "moderasi konten",
+    "judi online",
+    "pornografi"
+   ],
+   "en": [
+    "content moderation",
+    "illegal content",
+    "IT professional ethics",
+    "online gambling",
+    "pornography"
+   ]
+  },
+  "readingMinutes": 32,
+  "bodyWords": 6360,
+  "paragraphCount": 80,
+  "pageCount": 19,
+  "refCount": 17,
+  "headingCount": 36
+ },
+ "abstract": {
+  "id": "Penyebaran konten pornografi, pelanggaran kesusilaan, dan promosi judi <em>online</em> di media sosial menempatkan profesional Teknologi Informasi (TI) serta pengelola platform digital pada posisi yang menentukan. Rancangan sistem, algoritma rekomendasi, dan mekanisme moderasi menentukan apakah platform digital mempercepat atau menekan peredaran konten ilegal. Data Pusat Pelaporan dan Analisis Transaksi Keuangan (PPATK) menunjukkan 3,2 juta warga Indonesia terlibat judi <em>online</em> dan hampir 80% di antaranya menghabiskan hingga Rp100.000,00 per hari. Kami bertujuan mengidentifikasi prinsip tanggung jawab etis profesional TI dan menjelaskan peran serta tantangan platform digital dalam moderasi konten. Kami juga merumuskan sinergi etika profesi, kebijakan platform, serta regulasi hukum di Indonesia. Pendekatan yang kami gunakan adalah kajian kepustakaan yuridis-normatif terhadap peraturan perundang-undangan dan artikel jurnal, dengan satu kasus utama penyebaran konten asusila melalui siaran langsung di Kota Makassar. Hasil kajian menunjukkan bahwa konten ilegal tumbuh dari rendahnya literasi digital dan hukum serta budaya memviralkan. Kemudahan teknologi yang lemah kontrol dan kurangnya pengawasan keluarga turut memperbesar peluang penyebarannya. Regulasi seperti UU ITE, UU Pornografi, dan KUHP telah menetapkan larangan serta sanksi. Aturan penyelenggara sistem elektronik juga membebankan kewajiban moderasi kepada platform. Meskipun demikian, penegakan hukum saja tidak cukup. Prinsip etika profesi TI, terutama ethics by design dan tanggung jawab algoritmik, diperlukan agar pencegahan bekerja sejak tahap perancangan sistem. Penanggulangan yang efektif memadukan upaya preemptif, preventif, dan represif secara proporsional. Kami menyimpulkan bahwa pencegahan harus menjadi prioritas, penindakan menjadi pelengkap, dan tanggung jawab etis profesional TI berlanjut selama sistem dipakai masyarakat.",
+  "en": "Pornography, decency violations, and online gambling promotion on social media place IT professionals and digital platform managers in a decisive position. System design, recommendation algorithms, and moderation mechanisms determine whether digital platforms accelerate or suppress the circulation of illegal content. Data from the Financial Transaction Reports and Analysis Centre (PPATK) show that 3.2 million Indonesians are involved in online gambling and nearly 80% of them spend up to Rp100,000.00 per day. We identify the principles of IT professional ethics and explain the roles and challenges of digital platforms in content moderation. We also formulate a synergy between professional ethics, platform policies, and legal regulation in Indonesia. Our normative juridical literature approach examines legislation and journal articles, with one main case of spreading obscene content through live streaming in Makassar City. Illegal content thrives on low digital and legal literacy and on a culture of virality. Easy access to technology with weak control and limited family supervision add to its spread. The Electronic Information and Transactions Law (UU ITE), the Pornography Law, and the Criminal Code have set prohibitions and sanctions. Rules for electronic system operators also oblige platforms to moderate content. However, law enforcement alone is insufficient. IT professional ethics, especially ethics by design and algorithmic accountability, must underpin prevention from the system design stage. Effective countermeasures combine preemptive, preventive, and repressive efforts proportionally. We conclude that prevention must be prioritized and prosecution is complementary. The ethical responsibility of IT professionals continues as long as the public uses the system.",
+  "idWords": 238,
+  "enWords": 250,
+  "labels": {
+   "id": {
+    "tab": "Abstrak",
+    "code": "ID",
+    "keywords": "Kata kunci"
+   },
+   "en": {
+    "tab": "Abstract",
+    "code": "EN",
+    "keywords": "Keywords"
+   }
+  }
+ },
+ "stats": [
+  {
+   "value": "3,2",
+   "unit": "juta",
+   "label": "warga Indonesia terlibat judi online",
+   "note": "Data PPATK dalam Oktavianiasih (2025)",
+   "icon": "users"
+  },
+  {
+   "value": "~80",
+   "unit": "%",
+   "label": "di antaranya menghabiskan hingga Rp100.000,00 per hari",
+   "note": "Kelompok pengeluaran terbesar",
+   "icon": "trend"
+  },
+  {
+   "value": "5.000",
+   "unit": "rekening",
+   "label": "diblokir karena terindikasi transaksi judi online",
+   "note": "Per 15 Juni 2024",
+   "icon": "shield"
+  }
+ ],
+ "blocks": [
+  {
+   "type": "h1",
+   "id": "pendahuluan",
+   "number": "1",
+   "title": "Pendahuluan",
+   "html": "<strong>Pendahuluan</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Internet dan media sosial telah mengubah cara masyarakat dalam memanfaatkan teknologi, berbisnis, dan mencari informasi. Kemajuan teknologi ini secara umum memberikan dampak positif, terutama dalam memudahkan komunikasi serta membantu menyelesaikan pekerjaan manusia (Aslam, 2024). Namun, kemudahan yang sama juga kerap disalahgunakan untuk aktivitas yang melanggar norma dan hukum, seperti penyebaran berita bohong (<em>hoax</em>) hingga berbagai konten ilegal lainnya.",
+   "dropcap": true
+  },
+  {
+   "type": "p",
+   "html": "Dampak negatif dari pesatnya perkembangan teknologi tidak hanya berhenti pada berkurangnya interaksi sosial penggunanya di masyarakat umum (Aslam, 2024). Lebih jauh lagi, kecepatan dan masifnya arus informasi digital memudahkan penyebaran konten pornografi serta praktik seks daring yang dapat diakses oleh siapa saja. Kondisi ini sangat memprihatinkan karena konten pornografi berisiko merusak kesehatan pikiran, akal sehat, dan fisik. Anak dan remaja di bawah umur merupakan kelompok yang paling rentan terhadap paparan tersebut. Oleh karena itu, pengawasan orang tua sangat diperlukan. Orang tua perlu membimbing, mengawasi, dan mendampingi anak agar tidak terjerumus dalam paparan tersebut."
+  },
+  {
+   "type": "p",
+   "html": "Selain pornografi, persoalan serius lain yang marak terjadi di Indonesia adalah praktik judi <em>online</em>. Berdasarkan data Pusat Pelaporan dan Analisis Transaksi Keuangan (PPATK) yang dikutip oleh Oktavianiasih (2025), tercatat sebanyak 3,2 juta masyarakat Indonesia terlibat dalam judi <em>online</em>. Hampir 80% di antaranya menghabiskan dana hingga Rp100.000,00 setiap hari. Aktivitas ini bersifat sangat destruktif karena menawarkan iming-iming keuntungan berlipat ganda yang memicu adiksi, sehingga jumlah penggunanya terus meningkat dari waktu ke waktu (Oktavianiasih, 2025). Hingga 15 Juni 2024, tercatat sudah ada 5.000 rekening yang diblokir karena terindikasi melakukan transaksi judi <em>online</em>. Ironisnya, penyebaran judi <em>online</em> ini kerap dipercepat oleh keterlibatan sejumlah <em>influencer</em> dan figur publik yang memiliki massa besar dalam mempromosikan konten perjudian ilegal tersebut."
+  },
+  {
+   "type": "p",
+   "html": "Masifnya penyebaran konten pornografi, pelanggaran kesusilaan, dan promosi judi <em>online</em> di ruang digital menunjukkan bahwa persoalan ini tidak hanya menjadi tanggung jawab pengguna atau penegak hukum semata. Profesional Teknologi Informasi (TI) dan pengelola platform digital memegang peran krusial karena merekalah yang merancang arsitektur sistem, algoritma rekomendasi, serta mekanisme moderasi konten. Tanpa landasan etika profesi yang kuat dalam pengembangan dan pengelolaan sistem, platform digital justru berpotensi menjadi fasilitator bagi konten ilegal. Berangkat dari urgensi tersebut, kami memfokuskan kajian pada tanggung jawab etis profesional TI dan platform digital dalam menekan konten ilegal. Fokus pembahasan mencakup pornografi, pelanggaran kesusilaan, dan promosi judi <em>online</em>."
+  },
+  {
+   "type": "p",
+   "html": "Kajian sebelumnya lebih banyak menyoroti penegakan hukum terhadap konten pornografi (Aslam, 2024) dan pertanggungjawaban pidana <em>influencer</em> yang mempromosikan judi <em>online</em> (Hapsari, 2025; Oktavianiasih, 2025). Kajian lain membahas tanggung jawab hukum platform digital (Harsya, 2025; Yolianto dkk., 2025). Artikel ini menghubungkan ketiga perspektif tersebut melalui lensa etika profesi TI dan mengangkat tiga rumusan masalah. Pertama, bagaimana bentuk tanggung jawab etis profesional TI dalam merancang dan mengelola sistem digital guna menekan penyebaran konten ilegal? Kedua, bagaimana peran serta tantangan platform digital dalam membatasi peredaran konten pornografi dan pelanggaran kesusilaan serta promosi judi <em>online</em>? Bagaimana pula sinergi etika profesi TI, kebijakan platform digital, dan regulasi hukum di Indonesia dalam menciptakan ruang digital yang aman?"
+  },
+  {
+   "type": "p",
+   "html": "Agar pembahasan lebih terfokus, kajian ini dibatasi pada tiga hal. Pertama, jenis konten ilegal yang dibahas difokuskan pada pornografi dan pelanggaran kesusilaan, termasuk promosi judi <em>online</em> yang melibatkan figur publik atau <em>influencer</em>. Kedua, pembahasan etika berfokus pada peran profesional TI dan pengelola platform digital, bukan pada aspek teknis pemrograman atau penindakan pidana terhadap pelaku perorangan. Kajian regulasi mengacu pada kerangka hukum di Indonesia tentang informasi elektronik, pornografi, dan penyelenggara sistem elektronik."
+  },
+  {
+   "type": "p",
+   "html": "Kajian ini bertujuan untuk mengidentifikasi dan menganalisis prinsip tanggung jawab etis yang harus dipegang oleh profesional TI dalam menghadapi risiko penyalahgunaan teknologi untuk konten ilegal. Kami juga menjelaskan peran strategis platform digital dalam melaksanakan moderasi konten terhadap pornografi, kesusilaan, dan promosi judi <em>online</em>. Selain itu, kami merumuskan sinergi etika profesi dan teknologi moderasi dengan kepatuhan regulasi sebagai upaya preventif menekan peredaran konten ilegal."
+  },
+  {
+   "type": "p",
+   "html": "Hasil kajian ini diharapkan memberikan manfaat teoretis dan praktis. Secara teoretis, kajian ini memperkaya literatur etika profesi Teknologi Informasi. Kajian ini menyintesiskan tanggung jawab moral pengembang teknologi dan platform digital terhadap isu pornografi, kesusilaan, dan judi <em>online</em>. Secara praktis, hasil kajian menjadi pengingat dan acuan bagi profesional TI dalam menerapkan prinsip etika sejak tahap perancangan sistem (<em>ethics by design</em>) agar teknologi yang dihasilkan tidak menimbulkan dampak destruktif bagi masyarakat. Bagi pengelola platform digital, hasil kajian menjadi bahan pertimbangan dalam mengevaluasi dan memperkuat kebijakan moderasi konten serta sistem pelaporan terhadap promosi judi <em>online</em> dan konten asusila. Bagi masyarakat dan pengguna, kajian ini meningkatkan kesadaran kritis mengenai risiko konten ilegal di ruang digital dan pemahaman tentang peran kolektif dalam menjaga ekosistem internet yang sehat."
+  },
+  {
+   "type": "h1",
+   "id": "metode-penelitian",
+   "number": "2",
+   "title": "Metode Penelitian",
+   "html": "<strong>Metode Penelitian</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Kajian ini merupakan penelitian kepustakaan (<em>library research</em>) dengan pendekatan yuridis-normatif dan konseptual. Bahan hukum primer yang kami gunakan meliputi Undang-Undang Informasi dan Transaksi Elektronik serta Undang-Undang Pornografi. Kami juga menelaah Kitab Undang-Undang Hukum Pidana, Peraturan Pemerintah Nomor 71 Tahun 2019, dan Peraturan Menteri Komunikasi dan Informatika Nomor 5 Tahun 2020. Bahan hukum sekunder kami peroleh dari artikel jurnal dan literatur tentang <em>cybercrime</em> serta <em>cyberlaw</em>, termasuk kajian moderasi konten dan etika profesi Teknologi Informasi. Pengumpulan data dilakukan melalui studi dokumentasi, lalu dianalisis secara kualitatif dengan teknik analisis isi dan deskriptif-analitis. Hasil analisis tersebut kami sintesiskan dengan prinsip <em>ACM Code of Ethics and Professional Conduct</em> untuk menelaah kasus penyebaran konten asusila di Kota Makassar serta pola penjualan konten pornografi dan promosi judi <em>online</em>."
+  },
+  {
+   "type": "h1",
+   "id": "hasil-dan-pembahasan",
+   "number": "3",
+   "title": "Hasil dan Pembahasan",
+   "html": "<strong>Hasil dan Pembahasan</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Bagian ini membahas kasus penyebaran konten asusila sebagai kasus utama, serta penjualan konten pornografi dan promosi judi <em>online</em> sebagai kasus pendukung. Sebelum masuk ke analisis kasus, kami memaparkan kerangka teori tentang <em>cyberspace</em> dan <em>cybercrime</em>. Kerangka itu kami lengkapi dengan <em>cyberlaw</em> serta etika profesi Teknologi Informasi. Pembahasan disusun secara berurutan dari gambaran kasus hingga sinergi antarpihak. Urutannya meliputi dasar hukum serta motif dan penyebab pelaku, lalu tinjauan etika profesi dan upaya penanggulangan beserta hambatannya. Kasus tidak hanya dilihat sebagai pelanggaran hukum, tetapi juga sebagai persoalan perilaku, rancangan teknologi serta tanggung jawab bersama."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-1",
+   "number": "3.1",
+   "title": "Konsep Cyberspace dan Cybercrime",
+   "html": "<strong>Konsep </strong><strong><em>Cyberspace</em></strong><strong> dan </strong><strong><em>Cybercrime</em></strong>"
+  },
+  {
+   "type": "p",
+   "html": "Istilah ruang siber (<em>cyberspace</em>) merujuk pada lingkungan komunikasi berbasis komputer dan jaringan internet yang membentuk realitas virtual tanpa batas wilayah negara (<em>borderless</em>) (Sari, 2024). Walau interaksinya terjadi secara maya, orang-orang yang beraktivitas di dalamnya tetap berasal dari dunia nyata (<em>realspace</em>). Akibatnya, segala bentuk transaksi maupun penyebaran informasi di internet dapat menimbulkan dampak langsung di kehidupan fisik, baik secara psikologis, ekonomi, maupun hukum (Sari, 2024). Kemudahan akses dan sifat anonim di ruang siber membuat internet kerap dimanfaatkan untuk tindakan melanggar hukum yang disebut kejahatan siber (<em>cybercrime</em>) (Satriana dkk., 2023). Sari (2024) merumuskan <em>cybercrime</em> sebagai perbuatan melawan hukum yang memakai jaringan komputer sebagai alat atau menjadikan komputer sebagai objek sasaran, baik untuk mencari keuntungan maupun tujuan lain yang merugikan pihak lain."
+  },
+  {
+   "type": "p",
+   "html": "Dalam Kongres PBB X tentang pencegahan kejahatan di Wina tahun 2000 sebagaimana dikutip oleh Sari (2024), <em>cybercrime</em> dibagi menjadi dua kelompok:"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "<em>Cybercrime</em> dalam arti sempit (<em>computer crime</em>), yakni tindakan ilegal yang langsung menyerang sistem keamanan komputer atau data di dalamnya, misalnya peretasan (<em>hacking</em>), penyebaran <em>malware</em>, dan akses tanpa izin (<em>illegal access</em>).",
+    "<em>Cybercrime</em> dalam arti luas (<em>computer-related crime</em>), yakni tindakan ilegal yang menggunakan sistem komputer atau jaringan sebagai sarana, termasuk memiliki, menawarkan, atau menyebarkan informasi terlarang melalui internet."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Merujuk pada pembagian tersebut, konten ilegal (<em>illegal content</em>) masuk ke kategori <em>computer-related crime</em>. Komputer, jaringan internet, dan media sosial dipakai sebagai media untuk menyebarluaskan informasi yang melanggar hukum atau norma kesusilaan ke banyak orang dalam waktu singkat (Sari, 2024; Satriana dkk., 2023)."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-2",
+   "number": "3.2",
+   "title": "Konsep Konten Ilegal (Illegal Content)",
+   "html": "<strong>Konsep Konten Ilegal (</strong><strong><em>Illegal Content</em></strong><strong>)</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Kata konten berasal dari bahasa Inggris (<em>content</em>) yang berarti isi atau muatan. Pada media digital, konten adalah segala informasi yang tersedia di perangkat atau platform elektronik, mulai dari teks, gambar, suara, video, grafis, sampai tautan (Sari, 2024). Karena siapa pun kini dapat membuat dan mengunggah informasi dengan mudah, penyalahgunaan ruang digital untuk menyebarkan materi yang dilarang juga semakin sering terjadi."
+  },
+  {
+   "type": "p",
+   "html": "Konten ilegal (<em>illegal content</em>) adalah tindakan memasukkan, menulis, mengunggah, atau menyebarkan data dan informasi ke internet yang tidak benar, tidak etis, melanggar hukum, atau mengganggu ketertiban umum sehingga merugikan orang lain (Sari, 2024; Satriana dkk., 2023). Di Indonesia, cakupannya meliputi muatan kesusilaan atau pornografi, perjudian, pencemaran nama baik, pemerasan, pengancaman, berita bohong (<em>hoax</em>) yang merugikan konsumen, ujaran kebencian berbasis SARA, serta ancaman kekerasan (Sari, 2024). Sesuai batasan masalah pada pendahuluan, kajian ini memusatkan perhatian pada konten pornografi atau pelanggaran kesusilaan serta promosi judi <em>online</em>."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-2-1",
+   "number": "3.2.1",
+   "title": "Konten Pornografi dan Pelanggaran Kesusilaan",
+   "html": "<strong>Konten Pornografi dan Pelanggaran Kesusilaan</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Konten pornografi mencakup materi seksual dalam bentuk foto, video, gambar, tulisan, animasi, maupun suara yang memuat kecabulan atau eksploitasi seksual dan bertentangan dengan norma kesusilaan (Aslam, 2024). Di media sosial, materi semacam ini biasanya beredar melalui akun anonim, tautan tersembunyi, atau grup tertutup sehingga mudah muncul kembali meski sudah pernah diblokir. Aslam (2024) mengibaratkan peredaran konten pornografi di internet seperti “amoeba”, sebab ketika satu situs atau akun ditutup, akun dan tautan baru cepat bermunculan dalam jumlah yang lebih banyak. Paparan konten asusila ini dapat memicu kecanduan serta melanggar hak asasi manusia, misalnya saat konten pribadi disebarkan tanpa izin. Risiko terbesarnya mengarah pada anak-anak dan remaja di bawah umur yang masih rentan secara psikologis dan mudah mengakses internet tanpa pendampingan orang tua (Aslam, 2024; Sari, 2024)."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-2-2",
+   "number": "3.2.2",
+   "title": "Promosi Judi Online (Online Gambling)",
+   "html": "<strong>Promosi Judi </strong><strong><em>Online</em></strong><strong> (</strong><strong><em>Online Gambling</em></strong><strong>)</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Judi <em>online</em> adalah permainan taruhan berbasis internet yang mengandalkan untung-untungan dengan janji keuntungan cepat. Akses yang terbuka kapan saja melalui ponsel serta kemudahan pembayaran digital membuat praktik ini cepat menimbulkan kecanduan dan merusak kondisi ekonomi penggunanya maupun keluarga mereka (Yolianto dkk., 2025). Penyebaran judi <em>online</em> sekarang banyak memanfaatkan media sosial, aplikasi video pendek, siaran langsung (<em>live streaming</em>), dan kolom komentar. Para pengelola situs judi memasang iklan terselubung, tautan rujukan (<em>referral link</em>), serta bekerja sama dengan figur publik atau <em>influencer</em> melalui jasa <em>endorsement</em> (Hapsari, 2025; Yolianto dkk., 2025). Keterlibatan <em>influencer</em> dengan pengikut besar membuat judi <em>online</em> terlihat wajar di mata pengguna muda. Dalam hukum pidana, tindakan menyebarkan tautan situs judi dengan imbalan bayaran sudah memenuhi unsur kesengajaan (<em>dolus</em>), karena pelaku sadar membuat muatan perjudian dapat diakses publik (Hapsari, 2025)."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-3",
+   "number": "3.3",
+   "title": "Landasan Hukum Siber (Cyberlaw) di Indonesia terkait Konten Ilegal",
+   "html": "<strong>Landasan Hukum Siber (</strong><strong><em>Cyberlaw</em></strong><strong>) di Indonesia terkait Konten Ilegal</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Hukum siber (<em>cyberlaw</em>) atau hukum telematika adalah perangkat hukum yang mengatur pemanfaatan teknologi informasi dan komunikasi, hasil pertemuan antara hukum telekomunikasi, hukum media, dan hukum informatika (Sari, 2024). Cakupannya meliputi hak kekayaan intelektual, privasi, transaksi elektronik, kejahatan terhadap sistem komputer, prosedur pembuktian digital, serta pengaturan konten ilegal seperti pornografi dan perjudian (Sari, 2024). Di Indonesia, pornografi, kesusilaan, dan judi <em>online</em> diatur melalui beberapa peraturan berikut."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-3-1",
+   "number": "3.3.1",
+   "title": "Undang-Undang Informasi dan Transaksi Elektronik (UU ITE)",
+   "html": "<strong>Undang-Undang Informasi dan Transaksi Elektronik (UU ITE)</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Aturan utama mengenai kejahatan siber di Indonesia adalah Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik (UU ITE), yang telah diubah pertama kali melalui UU Nomor 19 Tahun 2016 dan diubah kedua kalinya melalui UU Nomor 1 Tahun 2024. Undang-undang ini memuat ketentuan pidana mengenai perbuatan yang dilarang di ruang siber sekaligus aturan penyidikan dan alat bukti elektronik (Sari, 2024). Beberapa pasal yang berkaitan langsung dengan topik artikel ini antara lain:"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "Pasal 27 ayat (1) jo. Pasal 45 ayat (1) melarang setiap orang dengan sengaja dan tanpa hak menyiarkan, mempertunjukkan, mendistribusikan, mentransmisikan, atau membuat dapat diaksesnya informasi maupun dokumen elektronik yang bermuatan melanggar kesusilaan untuk diketahui umum. Pelanggarnya diancam pidana penjara paling lama 6 tahun dan/atau denda paling banyak Rp1.000.000.000,00 (Sari, 2024; UU No. 1 Tahun 2024).",
+    "Pasal 27 ayat (2) jo. Pasal 45 ayat (3) melarang distribusi, transmisi, atau penyediaan akses terhadap informasi elektronik yang bermuatan perjudian. Pada perubahan kedua melalui UU Nomor 1 Tahun 2024, ancaman hukumannya diperberat menjadi penjara paling lama 10 tahun dan/atau denda paling banyak Rp10.000.000.000,00. Pasal ini pula yang dipakai untuk menjerat <em>influencer</em> maupun pihak lain yang mempromosikan situs judi <em>online</em> (Hapsari, 2025).",
+    "Pasal 40 dan Pasal 40A memberi wewenang kepada pemerintah untuk mencegah penyebarluasan konten yang dilarang, termasuk memutus akses (<em>takedown</em>) secara langsung atau memerintahkan penyelenggara sistem elektronik untuk menghapus konten ilegal demi melindungi kepentingan umum (Harsya, 2025)."
+   ]
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-3-2",
+   "number": "3.3.2",
+   "title": "Undang-Undang Nomor 44 Tahun 2008 tentang Pornografi",
+   "html": "<strong>Undang-Undang Nomor 44 Tahun 2008 tentang Pornografi</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Penanganan konten pornografi diperkuat secara khusus oleh Undang-Undang Nomor 44 Tahun 2008 tentang Pornografi. Aturan ini melarang pembuatan, penggandaan, penyebarluasan, penyiaran, penawaran, hingga penyediaan materi pornografi, termasuk melalui jaringan elektronik (Aslam, 2024). Undang-undang ini juga menekankan perlindungan anak, baik dari paparan konten pornografi maupun dari keterlibatan anak sebagai objek di dalamnya. Bersama UU ITE, aturan ini memberi dasar hukum yang jelas bagi penegak hukum untuk menindak peredaran konten asusila di internet (Aslam, 2024)."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-3-3",
+   "number": "3.3.3",
+   "title": "Regulasi Penyelenggara Sistem Elektronik (PSE) dan Kewajiban Platform Digital",
+   "html": "<strong>Regulasi Penyelenggara Sistem Elektronik (PSE) dan Kewajiban Platform Digital</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Kewajiban pengelola platform digital di Indonesia diatur dalam Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik (PP PSTE) serta Permenkominfo Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat (diubah dengan Permenkominfo Nomor 10 Tahun 2021). Kedua aturan ini mengelompokkan media sosial dan layanan berbagi konten buatan pengguna sebagai PSE Lingkup Privat <em>User-Generated Content</em> (UGC) yang wajib mengelola sistem secara aman, andal, dan bertanggung jawab (Harsya, 2025; Yolianto dkk., 2025)."
+  },
+  {
+   "type": "p",
+   "html": "PSE Lingkup Privat wajib menjaga agar layanannya tidak memuat atau memfasilitasi penyebaran konten terlarang, termasuk pornografi dan iklan judi <em>online</em>. Platform juga harus menyediakan fitur pengaduan bagi pengguna serta melaksanakan pemutusan akses (<em>notice and takedown</em>) sesuai tenggat waktu ketika menerima laporan atau perintah pemerintah. Jika lalai, PSE dapat dikenai sanksi administratif mulai dari teguran tertulis, denda, sampai pemblokiran akses layanan di Indonesia (Harsya, 2025; Yolianto dkk., 2025). Ketentuan ini sejalan dengan prinsip <em>safe harbor</em> bersyarat, yaitu platform hanya dibebaskan dari tanggung jawab hukum atas unggahan pengguna apabila mereka aktif memoderasi dan segera menindak konten ilegal setelah mengetahuinya (Yolianto dkk., 2025)."
+  },
+  {
+   "type": "p",
+   "html": "Dalam praktiknya, penerapan aturan <em>illegal content</em> tetap perlu dijaga agar proporsional. Satriana dkk. (2023) mencatat bahwa pasal-pasal tertentu dalam UU ITE sering menimbulkan persoalan ketika berhadapan dengan hak kebebasan berekspresi, sehingga pendekatan keadilan restoratif (<em>restorative justice</em>) mulai didorong untuk kasus tertentu yang bersifat ringan atau personal. Namun, untuk konten yang jelas merusak masyarakat luas dan kelompok rentan, seperti pornografi anak dan jaringan promosi judi <em>online</em>, ketegasan hukum serta kepatuhan platform tetap dibutuhkan (Aslam, 2024; Putra &amp; Putri, 2025)."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-4",
+   "number": "3.4",
+   "title": "Etika Profesi Teknologi Informasi dan Tanggung Jawab Platform Digital",
+   "html": "<strong>Etika Profesi Teknologi Informasi dan Tanggung Jawab Platform Digital</strong>"
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-4-1",
+   "number": "3.4.1",
+   "title": "Prinsip Etika Profesi Teknologi Informasi",
+   "html": "<strong>Prinsip Etika Profesi Teknologi Informasi</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Aturan hukum biasanya bergerak lebih lambat dibandingkan perkembangan teknologi baru. Karena itu, pengendalian konten ilegal memerlukan kesadaran moral dari para pelaku industrinya melalui etika profesi Teknologi Informasi (TI). Etika profesi TI adalah pedoman perilaku yang mengarahkan pengembang perangkat lunak, perancang sistem, pengelola data, dan operator platform agar setiap keputusan teknis tetap mempertimbangkan dampaknya bagi masyarakat (Amiruddin dkk., 2024). Tanpa prinsip etika, kemampuan teknis yang tinggi justru dapat menghasilkan sistem yang mudah disalahgunakan."
+  },
+  {
+   "type": "p",
+   "html": "Standar internasional yang banyak dijadikan rujukan di bidang komputasi adalah <em>ACM Code of Ethics and Professional Conduct</em> (Association for Computing Machinery [ACM], 2018). Empat prinsip di dalamnya berkaitan erat dengan upaya menekan konten ilegal (ACM, 2018; Amiruddin dkk., 2024):"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "Berkontribusi bagi kesejahteraan masyarakat (<em>contribute to society and human well-being</em>), yaitu mengarahkan pengembangan sistem agar bermanfaat bagi publik dan melindungi kelompok rentan seperti anak-anak.",
+    "Menghindari kerugian atau bahaya (<em>avoid harm</em>), yaitu mencegah dampak buruk secara psikologis maupun finansial yang dapat muncul dari celah desain sistem, termasuk paparan pornografi dan kecanduan judi <em>online</em>.",
+    "Bersikap jujur dan dapat dipercaya (<em>be honest and trustworthy</em>), yaitu terbuka mengenai cara kerja, keterbatasan, dan risiko sistem kepada pengguna.",
+    "Mengevaluasi dampak sistem secara menyeluruh (<em>give comprehensive and thorough evaluations of computer systems and their impacts</em>), yaitu menilai potensi penyalahgunaan sistem sejak sebelum hingga sesudah aplikasi dirilis."
+   ]
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-4-2",
+   "number": "3.4.2",
+   "title": "Konsep Ethics by Design dan Tanggung Jawab Algoritmik",
+   "html": "<strong>Konsep </strong><strong><em>Ethics by Design</em></strong><strong> dan Tanggung Jawab Algoritmik</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Penerapan etika profesi TI secara nyata terlihat pada pendekatan <em>ethics by design</em> atau <em>safety by design</em>. Konsep ini mengharuskan pengembang memasukkan aspek keamanan pengguna dan pencegahan penyalahgunaan sejak tahap awal perancangan arsitektur sistem, antarmuka, dan kebijakan layanan, bukan baru menambalnya setelah konten ilegal telanjur tersebar luas (Amiruddin dkk., 2024; Putra &amp; Putri, 2025)."
+  },
+  {
+   "type": "p",
+   "html": "Pendekatan ini berhubungan langsung dengan tanggung jawab algoritmik (<em>algorithmic accountability</em>). Di media sosial, algoritma rekomendasi dan sistem iklan menentukan konten apa yang paling sering muncul di layar pengguna. Jika algoritma hanya mengejar jumlah klik, waktu tonton (<em>engagement</em>), dan pendapatan iklan, sistem berpeluang ikut menyebarkan konten asusila maupun promosi judi <em>online</em> yang dikemas seperti konten hiburan biasa (Putra &amp; Putri, 2025). Melalui <em>ethics by design</em>, profesional TI dapat membangun fitur verifikasi usia, setelan keamanan bawaan (<em>default safety settings</em>), penyaringan pengiklan, serta audit algoritma rutin agar platform tidak ikut memperluas peredaran konten terlarang."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-4-3",
+   "number": "3.4.3",
+   "title": "Peran dan Mekanisme Moderasi Konten Platform Digital",
+   "html": "<strong>Peran dan Mekanisme Moderasi Konten Platform Digital</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Platform digital menjalankan moderasi konten (<em>content moderation</em>) untuk menyaring, meninjau, membatasi jangkauan, dan menghapus unggahan yang melanggar hukum atau pedoman komunitas (<em>community guidelines</em>) (Harsya, 2025; Putra &amp; Putri, 2025). Pada platform berskala besar, proses ini umumnya menggabungkan tiga cara kerja yang saling melengkapi. Pertama, moderasi otomatis berbasis kecerdasan buatan (<em>AI/automated moderation</em>) memakai pembelajaran mesin (<em>machine learning</em>) untuk mendeteksi gambar pornografi, kata kunci perjudian, dan pola tautan mencurigakan dalam jumlah unggahan yang sangat besar (Putra &amp; Putri, 2025). Kedua, moderasi manusia (<em>human moderation</em>) melibatkan tim peninjau untuk membaca konteks bahasa lokal, istilah samaran (<em>slang</em>), dan kasus abu-abu yang kerap luput dari mesin (Putra &amp; Putri, 2025). Ketiga, sistem pelaporan pengguna (<em>user reporting</em>) dan mekanisme <em>notice and takedown</em> membuka jalur bagi masyarakat maupun pemerintah agar konten bermasalah dapat segera ditindaklanjuti (Harsya, 2025; Yolianto dkk., 2025)."
+  },
+  {
+   "type": "p",
+   "html": "Dalam pelaksanaannya, moderasi konten menghadapi kendala teknis sekaligus dilema etis. Penyebar konten pornografi dan promosi judi <em>online</em> sering mengakali filter otomatis dengan memodifikasi ejaan teks, memakai tautan berantai, atau memanfaatkan siaran langsung (Aslam, 2024; Yolianto dkk., 2025). Di pihak platform, sistem otomatis rentan mengalami kesalahan, baik berupa <em>under-moderation</em> (<em>false negative</em>) saat konten ilegal lolos ke beranda pengguna, maupun <em>over-moderation</em> (<em>false positive</em>) saat konten yang sah ikut terhapus dan membatasi kebebasan berekspresi (Putra &amp; Putri, 2025). Selain itu, tarik-menarik antara target pendapatan iklan atau pertumbuhan pengguna dengan tanggung jawab menjaga keamanan ruang digital sering menjadi tantangan tersendiri bagi pengelola platform (Harsya, 2025)."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-4-4",
+   "number": "3.4.4",
+   "title": "Sinergi Etika Profesi, Kebijakan Platform, dan Regulasi Hukum",
+   "html": "<strong>Sinergi Etika Profesi, Kebijakan Platform, dan Regulasi Hukum</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Upaya menekan penyebaran konten pornografi, pelanggaran kesusilaan, dan promosi judi <em>online</em> tidak cukup jika hanya dibebankan kepada satu pihak. Regulasi <em>cyberlaw</em> seperti UU ITE (termasuk perubahan UU Nomor 1 Tahun 2024), UU Pornografi, PP Nomor 71 Tahun 2019, dan Permenkominfo Nomor 5 Tahun 2020 menetapkan batas hukum, kewajiban PSE, serta ancaman sanksi bagi pelanggarnya (Harsya, 2025; Sari, 2024). Kebijakan moderasi konten dan perangkat teknis dari platform digital berperan menjalankan penyaringan serta pemutusan akses secara cepat di lapangan (Putra &amp; Putri, 2025; Yolianto dkk., 2025). Sementara itu, etika profesi TI dan penerapan <em>ethics by design</em> mendorong pengembang serta pengelola sistem untuk menjaga keselamatan pengguna sejak tahap desain, bukan sekadar memenuhi syarat administratif saat ditegur regulator (Amiruddin dkk., 2024). Keterkaitan antara etika profesi, kebijakan platform digital, dan regulasi hukum inilah yang menjadi landasan analisis kasus pada bagian berikutnya."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-5",
+   "number": "3.5",
+   "title": "Gambaran Kasus",
+   "html": "<strong>Gambaran Kasus</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Subbab ini memaparkan peristiwa yang menjadi bahan analisis, yang terdiri atas satu kasus utama dan dua pola kasus pendukung. Kasus utama menggambarkan bagaimana konten asusila berpindah dari siaran langsung ke ruang percakapan tertutup, sedangkan kasus pendukung menunjukkan bahwa konten ilegal juga dapat muncul dalam bentuk penjualan konten pornografi dan promosi judi <em>online</em>. Gambaran ini diperlukan agar peran setiap pihak dan titik lemah dalam penyebaran konten dapat dipahami sebelum dianalisis lebih lanjut."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-5-1",
+   "number": "3.5.1",
+   "title": "Kasus Utama: Penyebaran Konten Asusila di Kota Makassar",
+   "html": "<strong>Kasus Utama: Penyebaran Konten Asusila di Kota Makassar</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Kasus utama yang dianalisis adalah penyebaran konten asusila di Kota Makassar yang dikaji oleh Busainah dkk. (2026). Peristiwanya berawal dari siaran langsung (<em>live streaming</em>) di Instagram yang sempat ditonton oleh 61 pengguna. Siaran tersebut kemudian direkam layar (<em>screen recording</em>) dan disebarkan ke grup WhatsApp. Akibatnya, konten tetap beredar dan dampak hukumnya tetap timbul meskipun siaran aslinya sudah dihentikan."
+  },
+  {
+   "type": "p",
+   "html": "Kasus ini menunjukkan dua lapis perbuatan, yaitu pihak yang menampilkan konten secara langsung dan pihak yang merekam serta meneruskannya. Keduanya berperan dalam memperluas jangkauan konten. Kasus ini juga memperlihatkan bahwa sekali konten digital direkam, penghapusan di sumber awal tidak lagi cukup untuk menghentikan penyebarannya."
+  },
+  {
+   "type": "p",
+   "html": "Dari sisi teknis, terdapat tiga tahap perpindahan konten, yaitu penayangan, perekaman, dan penerusan. Pada tahap penayangan, jumlah penonton masih terbatas pada orang yang sedang menyaksikan siaran. Setelah direkam, konten berubah menjadi berkas yang dapat disimpan, disalin, dan dikirim berkali-kali. Ketika berkas itu masuk ke grup percakapan, setiap anggota berpotensi meneruskannya lagi ke grup lain, sehingga jumlah orang yang melihatnya tidak lagi dapat dikendalikan oleh pelaku pertama maupun oleh platform tempat siaran berlangsung."
+  },
+  {
+   "type": "p",
+   "html": "Kasus ini penting bagi etika profesi TI karena memperlihatkan keterbatasan moderasi pada satu platform. Instagram hanya dapat menghentikan atau menghapus konten di dalam layanannya sendiri, sedangkan salinan yang berpindah ke WhatsApp berada di ruang percakapan yang lebih tertutup. Oleh sebab itu, pencegahan perlu dilakukan sedini mungkin, yaitu saat siaran masih berlangsung, dan perlu didukung oleh kesadaran pengguna untuk tidak merekam atau meneruskan konten tersebut."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-5-2",
+   "number": "3.5.2",
+   "title": "Kasus Pendukung: Pornografi dan Promosi Judi Online",
+   "html": "<strong>Kasus Pendukung: Pornografi dan Promosi Judi </strong><strong><em>Online</em></strong>"
+  },
+  {
+   "type": "p",
+   "html": "Selain kasus Makassar, terdapat dua pola lain yang relevan. Pertama, Aslam (2024) menggambarkan pelaku yang menjual konten pornografi dengan tarif tertentu serta pelaku yang menyebarkan konten pribadi untuk menjatuhkan harga diri korban. Kedua, Oktavianiasih (2025) menelaah promosi judi <em>online</em> oleh <em>influencer</em> melalui <em>endorsement</em> dan ulasan positif yang menampilkan judi sebagai jalan pintas memperoleh uang tanpa menjelaskan risikonya."
+  },
+  {
+   "type": "p",
+   "html": "Pada pola pertama, penjualan konten dan penyebaran konten pribadi memiliki perbedaan yang penting. Penjualan konten berorientasi pada pendapatan dan biasanya dilakukan secara berulang. Adapun penyebaran konten pribadi untuk mempermalukan seseorang menimbulkan korban yang jelas, yaitu orang yang ditampilkan tanpa persetujuannya. Korban tersebut dapat mengalami rasa malu, kecemasan, pengucilan sosial, hingga terganggunya pendidikan atau pekerjaan."
+  },
+  {
+   "type": "p",
+   "html": "Pada pola kedua, pengaruh <em>influencer</em> bersumber dari kepercayaan pengikutnya. Ulasan tentang kemenangan atau keuntungan dapat dianggap sebagai pengalaman nyata, padahal risiko kekalahan, utang, dan kecanduan tidak ditampilkan. Informasi yang tidak seimbang ini membuat pengikut, terutama yang masih muda atau sedang mengalami kesulitan ekonomi, lebih mudah tergoda untuk mencoba."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-6",
+   "number": "3.6",
+   "title": "Analisis Hukum Kasus",
+   "html": "<strong>Analisis Hukum Kasus</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Perbuatan dalam kasus tersebut perlu dianalisis berdasarkan waktu kejadiannya. Sejak KUHP nasional (UU Nomor 1 Tahun 2023) berlaku pada 2 Januari 2026, Pasal 27 ayat (1) dan Pasal 45 ayat (1) UU ITE dicabut. Penyebarluasan pornografi kini merujuk pada Pasal 407 KUHP sebagaimana disesuaikan dengan UU Nomor 1 Tahun 2026. Untuk perbuatan sebelum tanggal tersebut, ketentuan lama pada dasarnya menjadi rujukan dengan tetap memperhatikan asas penerapan aturan yang lebih menguntungkan bagi pelaku (Pasal 3 KUHP). Sementara itu, ketentuan perjudian dalam Pasal 27 ayat (2) UU ITE tetap berlaku."
+  },
+  {
+   "type": "p",
+   "html": "Perbedaan waktu kejadian perlu diperhatikan karena hukum pidana pada dasarnya tidak berlaku surut. Aparat harus terlebih dahulu memastikan kapan perbuatan dilakukan, lalu menentukan aturan yang berlaku pada saat itu. Apabila setelah perbuatan dilakukan terjadi perubahan peraturan, aturan baru dapat digunakan jika lebih menguntungkan bagi pelaku. Dalam kasus yang melibatkan beberapa orang, waktu dan peran masing-masing juga dapat berbeda, misalnya orang yang menyiarkan pertama kali dan orang yang meneruskan rekaman beberapa hari atau bulan kemudian."
+  },
+  {
+   "type": "table",
+   "id": "tabel-1",
+   "caption": "Tabel 1. Pemetaan Perbuatan dan Dasar Hukum",
+   "head": [
+    "Perbuatan",
+    "Dasar hukum (setelah 2 Januari 2026)",
+    "Ancaman maksimal"
+   ],
+   "rows": [
+    [
+     "Menyiarkan atau menyebarluaskan pornografi, termasuk meneruskan rekaman",
+     "Pasal 407 KUHP; UU Nomor 44 Tahun 2008",
+     "Pasal 407: penjara 10 tahun atau denda kategori VI (Rp2 miliar)"
+    ],
+    [
+     "Mempromosikan atau membuat dapat diaksesnya muatan judi online",
+     "Pasal 27 ayat (2) jo. Pasal 45 ayat (3) UU ITE",
+     "Penjara 10 tahun dan/atau denda Rp10 miliar"
+    ],
+    [
+     "Menawarkan atau memberi kesempatan berjudi tanpa izin",
+     "Pasal 426 KUHP",
+     "Penjara 9 tahun atau denda kategori VI (Rp2 miliar)"
+    ],
+    [
+     "Menggunakan kesempatan bermain judi tanpa izin",
+     "Pasal 427 KUHP",
+     "Penjara 3 tahun atau denda kategori III (Rp50 juta)"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Penerapan pasal tetap bergantung pada pembuktian unsur setiap perbuatan. Tidak semua konten yang dianggap melanggar kesopanan otomatis memenuhi pengertian pornografi, sehingga isi konten, peran pelaku, dan kesengajaannya harus dibuktikan. Pada kasus Makassar, pihak yang menampilkan konten, pihak yang merekam, dan pihak yang meneruskan rekaman perlu diperiksa secara terpisah. Hal yang perlu dibuktikan antara lain apakah isi rekaman memenuhi pengertian pornografi, siapa yang menyebarkannya, melalui akun atau nomor apa, serta apakah perbuatan tersebut dilakukan dengan sengaja. Dengan demikian, seseorang tidak dapat dianggap bersalah hanya karena menjadi anggota grup yang menerima kiriman tersebut tanpa memintanya."
+  },
+  {
+   "type": "p",
+   "html": "Pada kasus judi <em>online</em>, perlu dibedakan antara pihak yang mempromosikan, pihak yang menyelenggarakan atau memberi kesempatan berjudi, dan pihak yang ikut bermain. Perbedaan peran ini berpengaruh pada pasal dan ancaman pidana yang diterapkan, sebagaimana terlihat pada Tabel 1. Kategori denda dalam tabel merupakan sistem penggolongan denda dalam KUHP, dan angka yang tercantum adalah batas paling banyak, bukan jumlah yang pasti dijatuhkan oleh hakim."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-7",
+   "number": "3.7",
+   "title": "Analisis Motif",
+   "html": "<strong>Analisis Motif</strong>"
+  },
+  {
+   "type": "p",
+   "html": "<strong>1. Pencarian pengakuan sosial.</strong> Keinginan menjadi viral dan memperoleh perhatian mendorong seseorang menganggap tindakan menyimpang sebagai hal yang wajar, bahkan sekadar <em>prank</em> (Busainah dkk., 2026). Di media sosial, perhatian diukur dengan jumlah penonton, tanda suka, komentar, dan pengikut. Ukuran yang terlihat secara langsung ini dapat mendorong seseorang membuat konten yang makin berani agar menonjol. Label <em>prank</em> atau sekadar hiburan sering dipakai untuk meringankan kesan, padahal dampak konten tidak berubah hanya karena niatnya disebut bercanda."
+  },
+  {
+   "type": "p",
+   "html": "<strong>2. Keuntungan ekonomi.</strong> Konten pornografi diperjualbelikan (Aslam, 2024), sedangkan popularitas <em>influencer</em> dimanfaatkan untuk mempromosikan situs judi (Oktavianiasih, 2025). Motif ekonomi membuat pelanggaran cenderung dilakukan berulang dan terencana, karena setiap penjualan atau pendaftaran pemain dapat menghasilkan uang. Pelaku juga memiliki alasan untuk membuat akun cadangan ketika akun lama diblokir. Oleh karena itu, penanggulangannya perlu menyasar aliran pendapatan, misalnya iklan, rekening penampung, dan tautan rujukan, bukan hanya menghapus unggahan."
+  },
+  {
+   "type": "p",
+   "html": "<strong>3. Balas dendam.</strong> Konten pribadi disebarkan untuk mempermalukan dan menjatuhkan harga diri korban (Aslam, 2024). Motif ini umumnya muncul setelah hubungan pribadi berakhir atau terjadi konflik. Konten yang dahulu dibuat atau disimpan dalam hubungan kepercayaan kemudian dijadikan alat untuk menekan korban. Persetujuan untuk direkam atau menyimpan konten tidak sama dengan persetujuan untuk menyebarkannya."
+  },
+  {
+   "type": "p",
+   "html": "<strong>4. Dorongan emosional dan solidaritas semu.</strong> Sebagian pengguna ikut meneruskan konten karena penasaran atau merasa perlu memberi tahu orang lain, padahal tindakan itu memperluas penyebaran (Busainah dkk., 2026). Pelaku pada kelompok ini sering tidak merasa sebagai pelaku karena bukan pembuat konten. Alasan seperti “sekadar membagikan” atau “untuk peringatan” membuat tanggung jawab terasa terbagi kepada banyak orang. Padahal, setiap penerusan menambah penonton baru dan memperpanjang penderitaan orang yang ada di dalam konten."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-8",
+   "number": "3.8",
+   "title": "Analisis Penyebab",
+   "html": "<strong>Analisis Penyebab</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Jika motif menjelaskan alasan yang mendorong pelaku untuk bertindak, penyebab menjelaskan kondisi yang memungkinkan tindakan tersebut terjadi dan terus berulang. Penyebab penyebaran konten ilegal tidak berasal dari satu faktor saja, melainkan dari gabungan antara rendahnya literasi digital dan hukum, budaya memviralkan, kemudahan teknologi yang disertai lemahnya kontrol platform, serta kurangnya pengawasan keluarga. Keempat faktor tersebut saling berkaitan sehingga penanganannya tidak dapat dilakukan secara terpisah."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-8-1",
+   "number": "3.8.1",
+   "title": "Rendahnya Literasi Digital dan Hukum",
+   "html": "<strong>Rendahnya Literasi Digital dan Hukum</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Busainah dkk. (2026) menemukan bahwa kelompok usia muda kerap menganggap aktivitas daring sebagai urusan pribadi, sehingga tidak menyadari bahwa menyebarkan konten asusila, bahkan di lingkaran pertemanan, dapat berkonsekuensi pidana. Anggapan tersebut muncul karena aktivitas daring terasa berbeda dengan aktivitas di dunia nyata. Meneruskan berkas hanya memerlukan beberapa sentuhan pada layar, dilakukan tanpa berhadapan langsung dengan orang yang dirugikan, dan sering dilakukan di grup yang dianggap tertutup. Literasi digital seharusnya tidak berhenti pada kemampuan memakai aplikasi, tetapi juga mencakup pemahaman tentang jejak digital, privasi orang lain, serta akibat hukum dari mengunggah dan membagikan konten."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-8-2",
+   "number": "3.8.2",
+   "title": "Budaya Memviralkan dan Lingkungan Sosial",
+   "html": "<strong>Budaya Memviralkan dan Lingkungan Sosial</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Masyarakat cenderung menyebarkan suatu peristiwa melalui akun gosip atau informasi lokal daripada melaporkannya ke kanal resmi seperti Lontara Plus. Kebiasaan ini menimbulkan viktimisasi ganda bagi pihak yang terlibat (Busainah dkk., 2026). Viktimisasi ganda berarti pihak yang sudah dirugikan oleh peristiwa awal dirugikan sekali lagi oleh penyebaran dan komentar masyarakat. Akun gosip biasanya mengejar kecepatan dan perhatian, sehingga identitas seseorang dapat tersebar sebelum faktanya diperiksa. Sebaliknya, laporan melalui kanal resmi memungkinkan peristiwa ditindaklanjuti tanpa harus mempertontonkan konten kepada publik. Agar kebiasaan ini berubah, kanal pelaporan perlu mudah dijangkau, cepat memberi tanggapan, dan menjaga identitas pelapor."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-8-3",
+   "number": "3.8.3",
+   "title": "Kemudahan Teknologi dan Lemahnya Kontrol Platform",
+   "html": "<strong>Kemudahan Teknologi dan Lemahnya Kontrol Platform</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Secara kriminologis, kasus ini dapat dijelaskan dengan teori <em>strain</em>, yaitu pencarian pengakuan sosial melalui jalan menyimpang, dan teori struktur kesempatan, yaitu tersedianya sarana digital tanpa kontrol yang ketat (Busainah dkk., 2026). Fitur siaran langsung, perekaman layar, dan grup pesan memungkinkan konten berpindah antarplatform dalam waktu singkat. Teori <em>strain</em> menjelaskan bahwa penyimpangan dapat terjadi ketika seseorang merasakan tekanan karena tujuan yang diinginkan, seperti pengakuan atau penghasilan, sulit diperoleh dengan cara yang wajar. Teori struktur kesempatan menambahkan bahwa dorongan tersebut lebih mudah menjadi perbuatan apabila sarana untuk melakukannya tersedia. Dalam konteks ini, fitur siaran langsung dapat dipakai oleh siapa saja dalam hitungan detik, sedangkan pengawasan terhadap isi siaran lebih sulit dilakukan dibandingkan terhadap unggahan biasa karena berlangsung pada saat itu juga. Fitur tersebut pada dasarnya netral, tetapi rancangan yang tidak disertai pengaman dapat memperbesar peluang penyalahgunaan."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-8-4",
+   "number": "3.8.4",
+   "title": "Lemahnya Pengawasan Keluarga",
+   "html": "<strong>Lemahnya Pengawasan Keluarga</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Paparan tontonan tidak pantas, pergaulan bebas, serta kurangnya perhatian orang tua menjadi pintu masuk anak dan remaja ke konten pornografi (Aslam, 2024). Pengawasan keluarga tidak cukup dilakukan dengan melarang anak memakai gawai. Anak perlu diajak berbicara secara terbuka mengenai konten yang tidak pantas, cara menolak permintaan foto atau video pribadi, dan langkah yang harus dilakukan ketika menerima kiriman yang mengganggu. Jika anak takut dimarahi, ia cenderung menyembunyikan masalah sehingga bantuan datang terlambat. Orang tua juga dapat memanfaatkan pengaturan kontrol orang tua dan menyesuaikannya dengan usia anak."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-9",
+   "number": "3.9",
+   "title": "Analisis Etika Profesi Teknologi Informasi",
+   "html": "<strong>Analisis Etika Profesi Teknologi Informasi</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Hukum umumnya bekerja setelah konten tersebar. Karena itu, profesional TI dan pengelola platform memiliki tanggung jawab pada tahap pencegahan. Berdasarkan prinsip <em>ACM Code of Ethics and Professional Conduct</em> (ACM, 2018), kasus di atas dapat dianalisis sebagai berikut."
+  },
+  {
+   "type": "p",
+   "html": "<strong>1. Kesejahteraan masyarakat.</strong> Sistem harus dirancang dengan memperhatikan keselamatan publik, terutama anak dan remaja. Penerapannya terlihat pada keputusan yang diambil sebelum fitur diluncurkan. Pengembang perlu bertanya siapa yang akan memakai fitur, bagaimana fitur dapat disalahgunakan, dan siapa yang paling terdampak. Misalnya, akun yang terindikasi milik anak dapat dibatasi agar tidak melakukan siaran langsung atau menerima pesan dari orang tidak dikenal."
+  },
+  {
+   "type": "p",
+   "html": "<strong>2. Menghindari bahaya (</strong><strong><em>avoid harm</em></strong><strong>).</strong> Fitur siaran langsung perlu disertai pelaporan cepat, pembatasan akses, dan moderasi karena konten dapat direkam serta disebarkan ulang. Karena siaran langsung tidak dapat diperiksa sepenuhnya sebelum ditayangkan, sistem perlu mampu mengenali tanda pelanggaran selama siaran berjalan, memberi prioritas pada laporan penonton, dan menghentikan siaran setelah pelanggaran dipastikan. Platform tidak dapat sepenuhnya mencegah perekaman layar dari perangkat lain, sehingga kecepatan penindakan menjadi sangat menentukan."
+  },
+  {
+   "type": "p",
+   "html": "<strong>3. Kejujuran dan dapat dipercaya.</strong> Platform dan agensi iklan perlu memverifikasi pengiklan serta menolak promosi judi yang dikemas sebagai hiburan atau peluang keuntungan instan. Prinsip ini juga berlaku ketika profesional TI diminta membangun sistem iklan atau halaman promosi. Ia tidak sepatutnya menyamarkan tautan judi, merancang pengalihan tersembunyi, atau membantu pengiklan mengakali pemeriksaan. Platform pun perlu menjelaskan aturan moderasinya dengan bahasa yang jelas serta memberi tahu pengguna alasan suatu konten dihapus."
+  },
+  {
+   "type": "p",
+   "html": "<strong>4. Privasi dan perlindungan korban.</strong> Konten pribadi yang disebarkan tanpa izin harus dapat diturunkan dengan cepat, dan data untuk pembuktian dikelola sesuai prinsip pelindungan data pribadi. Perlindungan korban harus diutamakan dalam rancangan prosedur. Laporan mengenai konten intim sebaiknya ditangani melalui jalur prioritas tanpa memaksa korban mengulang cerita berkali-kali. Akses petugas terhadap bukti perlu dibatasi dan dicatat agar konten tidak bocor dari pihak yang seharusnya menanganinya."
+  },
+  {
+   "type": "p",
+   "html": "<strong>5. Kompetensi dan akuntabilitas.</strong> Profesional TI perlu menguasai deteksi konten, keamanan sistem, dan forensik digital, serta bertanggung jawab atas keputusan teknis yang dibuatnya. Akuntabilitas berarti ada pihak yang jelas bertanggung jawab ketika sistem gagal, bukan sekadar menyalahkan algoritma. Keputusan otomatis perlu dapat ditelusuri, hasil deteksi perlu dievaluasi secara berkala, dan pengguna yang kontennya keliru dihapus perlu diberi kesempatan mengajukan keberatan. Profesional TI yang menemukan celah berbahaya juga berkewajiban melaporkannya kepada pihak yang berwenang di organisasinya."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-10",
+   "number": "3.10",
+   "title": "Upaya Penanggulangan",
+   "html": "<strong>Upaya Penanggulangan</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Berdasarkan analisis motif, penyebab, dan etika profesi di atas, penanggulangan konten ilegal tidak cukup dilakukan dengan satu cara. Upaya tersebut perlu dibagi ke dalam tiga lapis yang saling melengkapi, yaitu upaya preemptif untuk menangani akar masalah, upaya preventif untuk mempersempit kesempatan terjadinya pelanggaran, dan upaya represif untuk menindak pelanggaran yang sudah terjadi."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-10-1",
+   "number": "3.10.1",
+   "title": "Upaya Preemptif",
+   "html": "<strong>Upaya Preemptif</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Upaya preemptif menyasar akar masalah melalui pendidikan literasi digital dan hukum di sekolah, kampus, dan keluarga. Orang tua perlu mendampingi anak dalam menggunakan internet, sedangkan <em>influencer</em> perlu memahami konsekuensi hukum dan etis dari setiap promosi yang diterimanya. Pendidikan tersebut akan lebih efektif apabila memakai contoh yang dekat dengan kehidupan sehari-hari, misalnya apa yang harus dilakukan ketika menerima video asusila di grup kelas atau melihat teman mempromosikan situs judi. Sekolah dan kampus dapat memasukkannya ke dalam mata pelajaran, mata kuliah etika profesi, atau kegiatan pengenalan mahasiswa baru. Sasarannya bukan sekadar membuat peserta takut pada hukuman, melainkan membangun empati terhadap korban dan kebiasaan berpikir sebelum membagikan sesuatu. Dengan demikian, upaya preemptif merupakan investasi jangka panjang yang hasilnya bergantung pada konsistensi keluarga, lembaga pendidikan, dan masyarakat dalam memberikan teladan."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-10-2",
+   "number": "3.10.2",
+   "title": "Upaya Preventif",
+   "html": "<strong>Upaya Preventif</strong>"
+  },
+  {
+   "type": "p",
+   "html": "<strong>1. Menerapkan </strong><strong><em>ethics by design</em></strong><strong>, antara lain verifikasi usia dan pengaturan keamanan bawaan (</strong><strong><em>default safety settings</em></strong><strong>).</strong> Verifikasi usia membantu membatasi akses anak terhadap fitur atau konten berisiko, sedangkan pengaturan bawaan yang aman membuat perlindungan sudah aktif tanpa harus dicari sendiri oleh pengguna. Verifikasi usia tetap harus mengumpulkan data sesedikit mungkin agar tidak menimbulkan risiko privasi baru."
+  },
+  {
+   "type": "p",
+   "html": "<strong>2. Menggabungkan moderasi berbasis kecerdasan buatan dengan peninjauan oleh manusia, termasuk pada siaran langsung.</strong> Mesin berguna untuk memeriksa unggahan dalam jumlah besar dengan cepat, sedangkan manusia diperlukan untuk menilai konteks, bahasa daerah, dan istilah samaran. Peninjau manusia juga perlu mendapat pelatihan serta dukungan psikologis karena pekerjaannya membuat mereka terpapar konten yang mengganggu."
+  },
+  {
+   "type": "p",
+   "html": "<strong>3. Menandai konten terlarang yang sudah dikenali agar tidak mudah diunggah ulang, misalnya dengan pencocokan </strong><strong><em>hash</em></strong><strong>.</strong> <em>Hash</em> dapat diibaratkan sebagai sidik jari digital sebuah berkas. Jika konten yang sama diunggah lagi, sistem dapat mengenalinya tanpa menunggu laporan baru. Perubahan kecil pada berkas dapat mengubah <em>hash</em> biasa, sehingga diperlukan pula teknik <em>perceptual hashing</em> yang mengenali kemiripan tampilan."
+  },
+  {
+   "type": "p",
+   "html": "<strong>4. Menyaring pengiklan serta tautan rujukan (</strong><strong><em>referral link</em></strong><strong>) menuju situs judi.</strong> Penyaringan dilakukan dengan memeriksa identitas pengiklan, isi materi iklan, dan alamat tujuan tautan. Pemeriksaan tidak cukup dilakukan sekali, karena tujuan tautan dapat diubah setelah iklan disetujui."
+  },
+  {
+   "type": "p",
+   "html": "<strong>5. Menyediakan tombol pelaporan yang mudah dan mengaudit algoritma rekomendasi secara berkala.</strong> Pengguna sebaiknya dapat memilih alasan pelaporan secara spesifik dan memantau status laporannya. Audit algoritma dilakukan untuk memastikan konten terlarang tidak ikut direkomendasikan hanya karena banyak ditonton."
+  },
+  {
+   "type": "p",
+   "html": "Kelima langkah preventif tersebut perlu diterapkan secara bersamaan karena masing-masing memiliki keterbatasan. Dengan pengamanan yang berlapis, pelanggaran yang lolos dari satu tahap masih dapat dicegah atau ditemukan pada tahap berikutnya."
+  },
+  {
+   "type": "h3",
+   "id": "bagian-3-10-3",
+   "number": "3.10.3",
+   "title": "Upaya Represif",
+   "html": "<strong>Upaya Represif</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Upaya represif dilakukan melalui pemutusan akses dan penurunan konten (<em>notice and takedown</em>), pengumpulan bukti digital secara sah, serta penindakan terhadap pembuat, penyebar, dan promotor. Pemerintah dapat menjatuhkan sanksi administratif kepada penyelenggara sistem elektronik yang lalai. Penanganan juga harus melindungi korban agar tidak mengalami viktimisasi ulang. Penindakan perlu dilakukan secara berurutan dan hati-hati. Konten yang membahayakan harus segera dibatasi agar tidak makin menyebar, tetapi bukti seperti alamat tautan, identitas akun, waktu unggah, dan catatan sistem perlu diamankan sesuai prosedur sebelum hilang. Penanganan juga sebaiknya tidak berhenti pada pengguna yang meneruskan konten, melainkan menelusuri pembuat, penyebar pertama, dan pihak yang memperoleh keuntungan."
+  },
+  {
+   "type": "p",
+   "html": "Bagi masyarakat, langkah praktis yang dapat dilakukan ialah tidak merekam atau meneruskan konten asusila, menyimpan informasi tautan dan akun seperlunya untuk pelaporan, lalu melapor ke platform, kepolisian, atau kanal pengaduan pemerintah. Saat melapor, masyarakat tidak perlu mengirimkan ulang konten asusila kepada orang lain sebagai bukti. Cukup catat nama akun, alamat tautan, dan waktu ditemukan, lalu ikuti petunjuk dari pihak penerima laporan. Orang yang berada di dalam konten sebaiknya didukung untuk mendapatkan pendampingan hukum dan psikologis, bukan disalahkan atau dijadikan bahan pembicaraan. Oleh karena itu, keberhasilan upaya represif tidak hanya diukur dari banyaknya konten yang dihapus atau pelaku yang dihukum, tetapi juga dari terlindunginya korban dan berkurangnya pengulangan pelanggaran."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-11",
+   "number": "3.11",
+   "title": "Hambatan Penanggulangan",
+   "html": "<strong>Hambatan Penanggulangan</strong>"
+  },
+  {
+   "type": "p",
+   "html": "<strong>1. Situs dan akun baru terus bermunculan setelah diblokir, seperti “amoeba” (Aslam, 2024; Oktavianiasih, 2025).</strong> Pemblokiran satu alamat tidak menghentikan jaringan di belakangnya. Karena itu, pemantauan harus berkelanjutan dan disertai pertukaran informasi antara platform, penyedia layanan internet, lembaga keuangan, dan pemerintah."
+  },
+  {
+   "type": "p",
+   "html": "<strong>2. Akun palsu, enkripsi, VPN, dan server di luar negeri menyulitkan pelacakan pelaku (Busainah dkk., 2026; Oktavianiasih, 2025).</strong> Teknologi seperti enkripsi dan VPN memiliki kegunaan yang sah untuk melindungi privasi, sehingga penyelesaiannya bukan dengan menghilangkannya. Yang dibutuhkan ialah peningkatan kemampuan penyelidikan digital dan kerja sama lintas negara yang dilakukan sesuai prosedur hukum."
+  },
+  {
+   "type": "p",
+   "html": "<strong>3. Bukti digital sulit dikumpulkan, terutama apabila perangkat atau akun digunakan bersama (Aslam, 2024).</strong> Perangkat atau akun yang dipakai bersama menyulitkan pembuktian mengenai siapa yang sebenarnya melakukan unggahan. Bukti digital juga mudah diubah atau dihapus, sehingga keasliannya harus dijaga sejak pertama kali dikumpulkan."
+  },
+  {
+   "type": "p",
+   "html": "<strong>4. Korban enggan melapor karena tekanan psikologis dan stigma (Busainah dkk., 2026).</strong> Korban dapat khawatir konten semakin dikenal, keluarganya malu, atau dirinya justru disalahkan. Kerahasiaan identitas dan sikap petugas yang tidak menghakimi menjadi syarat penting agar korban berani melapor."
+  },
+  {
+   "type": "p",
+   "html": "<strong>5. Fasilitas dan kapasitas aparat penegak hukum masih terbatas (Aslam, 2024).</strong> Jumlah laporan dan konten yang beredar dapat jauh melampaui kemampuan petugas. Penguatan perlu mencakup peralatan forensik digital, pelatihan yang diperbarui mengikuti perkembangan teknologi, dan penentuan prioritas pada kasus yang melibatkan anak atau jaringan terorganisasi."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-3-12",
+   "number": "3.12",
+   "title": "Sinergi Etika Profesi, Platform Digital, dan Regulasi",
+   "html": "<strong>Sinergi Etika Profesi, Platform Digital, dan Regulasi</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Ketiga unsur tersebut saling melengkapi. Regulasi menetapkan larangan, kewajiban, dan sanksi. Platform menjalankan moderasi, pelaporan, serta pemutusan akses. Etika profesi mengarahkan keputusan desain dan pengelolaan sehari-hari yang tidak selalu diatur secara rinci oleh hukum. Sinergi ini memerlukan dukungan masyarakat sebagai pengguna sekaligus pelapor. Meskipun demikian, moderasi harus tetap proporsional agar tidak membatasi ekspresi yang sah atau berubah menjadi pengawasan berlebihan."
+  },
+  {
+   "type": "p",
+   "html": "Sebagai gambaran, pada kasus siaran langsung, regulasi menentukan bahwa penyebarluasan pornografi dilarang. Platform berperan menghentikan siaran, menghapus unggahan ulang, dan menerima laporan. Profesional TI memastikan fitur pelaporan dan deteksi benar-benar berfungsi. Masyarakat tidak meneruskan rekaman, sedangkan aparat menelusuri pihak yang bertanggung jawab. Apabila salah satu peran tidak berjalan, misalnya platform cepat menghapus tetapi pengguna terus menyebarkan salinannya, penanggulangan tidak akan tuntas."
+  },
+  {
+   "type": "p",
+   "html": "Berdasarkan seluruh pembahasan, kami menilai bahwa pencegahan harus ditempatkan sebagai prioritas, sementara penindakan menjadi pelengkap ketika pelanggaran tetap terjadi. Tanggung jawab etis profesional TI tidak berakhir saat sistem selesai dibuat, tetapi berlanjut selama sistem tersebut dipakai dan dampaknya dirasakan oleh masyarakat."
+  },
+  {
+   "type": "h1",
+   "id": "penutup",
+   "number": "4",
+   "title": "Penutup",
+   "html": "<strong>Penutup</strong>"
+  },
+  {
+   "type": "h2",
+   "id": "bagian-4-1",
+   "number": "4.1",
+   "title": "Kesimpulan",
+   "html": "<strong>Kesimpulan</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Kami menyimpulkan bahwa pornografi, pelanggaran kesusilaan, dan promosi judi <em>online</em> termasuk <em>computer-related crime</em>. Ketiganya memanfaatkan media sosial, siaran langsung, dan ruang percakapan tertutup untuk memperluas jangkauannya. Kasus penyebaran konten asusila melalui siaran langsung di Instagram yang direkam dan diteruskan melalui grup WhatsApp menunjukkan bahwa penghapusan di sumber awal tidak cukup untuk menghentikan penyebaran. Skala judi <em>online</em> juga besar, dengan 3,2 juta warga Indonesia terlibat dan hampir 80% di antaranya menghabiskan hingga Rp100.000,00 per hari (Oktavianiasih, 2025)."
+  },
+  {
+   "type": "p",
+   "html": "Secara hukum, penyebarluasan pornografi dapat dijerat dengan Pasal 407 KUHP dan UU Nomor 44 Tahun 2008. Promosi dan penyelenggaraan judi <em>online</em> dapat dijerat dengan Pasal 27 ayat (2) jo. Pasal 45 ayat (3) UU ITE, Pasal 426 KUHP, serta Pasal 427 KUHP. Penerapan pasal tetap bergantung pada pembuktian unsur, waktu kejadian, dan peran masing-masing pelaku. Aparat perlu membedakan pelaku utama, penyebar ulang, dan korban agar penindakan berlangsung adil."
+  },
+  {
+   "type": "p",
+   "html": "Dari sisi etika profesi, tanggung jawab profesional TI tidak berhenti pada kepatuhan terhadap aturan. Prinsip <em>ACM Code of Ethics and Professional Conduct</em> menuntut kontribusi bagi kesejahteraan masyarakat dan penghindaran bahaya. Prinsip itu juga menuntut kejujuran, perlindungan privasi korban, serta kompetensi dan akuntabilitas. Nilai-nilai tersebut diwujudkan melalui <em>ethics by design</em>, tanggung jawab algoritmik, serta moderasi yang memadukan kecerdasan buatan dan peninjauan manusia. Platform juga perlu bekerja sama dengan regulator dan masyarakat."
+  },
+  {
+   "type": "p",
+   "html": "Sinergi antara etika profesi, kebijakan platform, dan regulasi hukum menjadi kunci penanggulangan. Regulasi menetapkan larangan dan sanksi, sedangkan platform menjalankan moderasi dan pemutusan akses. Profesional TI memastikan sistem dirancang aman sejak awal, dan masyarakat berperan sebagai pengguna sekaligus pelapor. Pencegahan perlu ditempatkan sebagai prioritas, sedangkan penindakan menjadi pelengkap ketika pelanggaran tetap terjadi. Tanggung jawab etis profesional TI berlanjut selama sistem dipakai dan dampaknya dirasakan masyarakat."
+  },
+  {
+   "type": "h2",
+   "id": "bagian-4-2",
+   "number": "4.2",
+   "title": "Saran",
+   "html": "<strong>Saran</strong>"
+  },
+  {
+   "type": "p",
+   "html": "Pemerintah dan regulator perlu memperkuat pengawasan serta menyediakan kanal pelaporan yang mudah dijangkau dan menjaga identitas pelapor. Pengelola platform digital perlu menerapkan moderasi berlapis, audit algoritma, dan jalur prioritas untuk konten intim tanpa izin. Profesional TI perlu menjadikan etika profesi sebagai bagian dari proses perancangan sistem, bukan sekadar formalitas. Masyarakat perlu membiasakan diri tidak merekam atau meneruskan konten asusila, lalu melapor melalui kanal resmi."
+  }
+ ],
+ "toc": [
+  {
+   "id": "abstrak",
+   "number": "",
+   "title": "Abstrak & Abstract",
+   "level": 1,
+   "kind": "front"
+  },
+  {
+   "id": "pendahuluan",
+   "number": "1",
+   "title": "Pendahuluan",
+   "level": 1,
+   "kind": "section"
+  },
+  {
+   "id": "metode-penelitian",
+   "number": "2",
+   "title": "Metode Penelitian",
+   "level": 1,
+   "kind": "section"
+  },
+  {
+   "id": "hasil-dan-pembahasan",
+   "number": "3",
+   "title": "Hasil dan Pembahasan",
+   "level": 1,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-1",
+   "number": "3.1",
+   "title": "Konsep Cyberspace dan Cybercrime",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-2",
+   "number": "3.2",
+   "title": "Konsep Konten Ilegal (Illegal Content)",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-2-1",
+   "number": "3.2.1",
+   "title": "Konten Pornografi dan Pelanggaran Kesusilaan",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-2-2",
+   "number": "3.2.2",
+   "title": "Promosi Judi Online (Online Gambling)",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-3",
+   "number": "3.3",
+   "title": "Landasan Hukum Siber (Cyberlaw) di Indonesia terkait Konten Ilegal",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-3-1",
+   "number": "3.3.1",
+   "title": "Undang-Undang Informasi dan Transaksi Elektronik (UU ITE)",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-3-2",
+   "number": "3.3.2",
+   "title": "Undang-Undang Nomor 44 Tahun 2008 tentang Pornografi",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-3-3",
+   "number": "3.3.3",
+   "title": "Regulasi Penyelenggara Sistem Elektronik (PSE) dan Kewajiban Platform Digital",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-4",
+   "number": "3.4",
+   "title": "Etika Profesi Teknologi Informasi dan Tanggung Jawab Platform Digital",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-4-1",
+   "number": "3.4.1",
+   "title": "Prinsip Etika Profesi Teknologi Informasi",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-4-2",
+   "number": "3.4.2",
+   "title": "Konsep Ethics by Design dan Tanggung Jawab Algoritmik",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-4-3",
+   "number": "3.4.3",
+   "title": "Peran dan Mekanisme Moderasi Konten Platform Digital",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-4-4",
+   "number": "3.4.4",
+   "title": "Sinergi Etika Profesi, Kebijakan Platform, dan Regulasi Hukum",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-5",
+   "number": "3.5",
+   "title": "Gambaran Kasus",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-5-1",
+   "number": "3.5.1",
+   "title": "Kasus Utama: Penyebaran Konten Asusila di Kota Makassar",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-5-2",
+   "number": "3.5.2",
+   "title": "Kasus Pendukung: Pornografi dan Promosi Judi Online",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-6",
+   "number": "3.6",
+   "title": "Analisis Hukum Kasus",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-7",
+   "number": "3.7",
+   "title": "Analisis Motif",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-8",
+   "number": "3.8",
+   "title": "Analisis Penyebab",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-8-1",
+   "number": "3.8.1",
+   "title": "Rendahnya Literasi Digital dan Hukum",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-8-2",
+   "number": "3.8.2",
+   "title": "Budaya Memviralkan dan Lingkungan Sosial",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-8-3",
+   "number": "3.8.3",
+   "title": "Kemudahan Teknologi dan Lemahnya Kontrol Platform",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-8-4",
+   "number": "3.8.4",
+   "title": "Lemahnya Pengawasan Keluarga",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-9",
+   "number": "3.9",
+   "title": "Analisis Etika Profesi Teknologi Informasi",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-10",
+   "number": "3.10",
+   "title": "Upaya Penanggulangan",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-10-1",
+   "number": "3.10.1",
+   "title": "Upaya Preemptif",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-10-2",
+   "number": "3.10.2",
+   "title": "Upaya Preventif",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-10-3",
+   "number": "3.10.3",
+   "title": "Upaya Represif",
+   "level": 3,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-11",
+   "number": "3.11",
+   "title": "Hambatan Penanggulangan",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-3-12",
+   "number": "3.12",
+   "title": "Sinergi Etika Profesi, Platform Digital, dan Regulasi",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "penutup",
+   "number": "4",
+   "title": "Penutup",
+   "level": 1,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-4-1",
+   "number": "4.1",
+   "title": "Kesimpulan",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "bagian-4-2",
+   "number": "4.2",
+   "title": "Saran",
+   "level": 2,
+   "kind": "section"
+  },
+  {
+   "id": "daftar-pustaka",
+   "number": "",
+   "title": "Daftar Pustaka",
+   "level": 1,
+   "kind": "back"
+  }
+ ],
+ "references": [
+  {
+   "html": "Amiruddin, Rahman, A., Tanjung, M. I., Sirait, M. Z., &amp; Ritonga, S. J. (2024). Etika Profesional Dalam Menghadapi Tantangan Teknologi Informasi. <em>Innovative: Journal of Social Science Research</em>, 4(4), 8118–8125. <em>https://doi.org/10.31004/innovative.v4i4.14084</em>"
+  },
+  {
+   "html": "Aslam, R. C. (2024). Respon Negara dalam Menangkal Konten Pornografi di Media Sosial: Peluang dan Tantangan Penegakan Hukum Terhadap Konten Pornografi. <em>Staatsrecht: Jurnal Hukum Kenegaraan dan Politik Islam</em>, 4(1)."
+  },
+  {
+   "html": "Association for Computing Machinery (ACM). (2018). <em>ACM Code of Ethics and Professional Conduct</em>. Association for Computing Machinery. <em>https://www.acm.org/code-of-ethics</em>"
+  },
+  {
+   "html": "Busainah, D. A., Renggong, R., &amp; Zubaidah, S. (2026). Analisis kriminologis tindak pidana informasi elektronik yang melanggar kesusilaan. <em>Clavia: Journal of Law</em>, 24(2), 542–549. <em>https://doi.org/10.56326/clavia.v24i2.9975</em>"
+  },
+  {
+   "html": "Hapsari, A. A. (2025). Analisis Pertanggungjawaban Pidana Influencer Pelaku Endorse Judi Online di TikTok Ditinjau dari UU ITE No. 1 Tahun 2024. <em>Jurnal Dinamika Sosial dan Sains</em>, 2(7), 989–995."
+  },
+  {
+   "html": "Harsya, R. M. K. (2025). Tinjauan Yuridis terhadap Tanggung Jawab Platform Digital atas Konten Ilegal Menurut Hukum Indonesia. <em>Sanskara Hukum dan HAM</em>, 4(1), 276–286."
+  },
+  {
+   "html": "Oktavianiasih, K. (2025). Penegakan hukum terhadap konten promosi judi online yang dilakukan oleh influencer di media sosial. <em>Hukum Inovatif: Jurnal Ilmu Hukum Sosial dan Humaniora</em>, 2(3), 1–8. <em>https://doi.org/10.62383/humif.v2i3.1671</em>"
+  },
+  {
+   "html": "Peraturan Menteri Komunikasi dan Informatika Nomor 5 Tahun 2020 tentang Penyelenggara Sistem Elektronik Lingkup Privat (sebagaimana telah diubah dengan Peraturan Menteri Komunikasi dan Informatika Nomor 10 Tahun 2021)."
+  },
+  {
+   "html": "Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik."
+  },
+  {
+   "html": "Putra, G. R. A., &amp; Putri, S. A. M. C. (2025). Moderasi Konten dalam Perspektif Hukum dan Etika Digital. <em>'Adalah: Buletin Hukum dan Kerangka Keadilan</em>, 9(7)."
+  },
+  {
+   "html": "Sari, I. (2024). Konten Ilegal (Illegal Content): Sebuah Tindak Pidana Menurut Undang-Undang Informasi dan Transaksi Elektronik (UU ITE). <em>Jurnal Sistem Informasi Universitas Suryadarma</em>, 11(1), 69–88."
+  },
+  {
+   "html": "Satriana, I. M. W. C., Dewi, N. M. L., &amp; Dippayana, I. P. A. M. (2023). Pengaturan Tindak Pidana Illegal Content Perspektif Restorative Justice di Masa yang Akan Datang (Ius Constituendum). <em>Jurnal Komunikasi Hukum (JKH)</em>, 9(2), 128–142."
+  },
+  {
+   "html": "Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana."
+  },
+  {
+   "html": "Undang-Undang Nomor 1 Tahun 2024 tentang Perubahan Kedua atas Undang-Undang Nomor 11 Tahun 2008 tentang Informasi dan Transaksi Elektronik."
+  },
+  {
+   "html": "Undang-Undang Nomor 1 Tahun 2026 tentang Penyesuaian Pidana."
+  },
+  {
+   "html": "Undang-Undang Nomor 44 Tahun 2008 tentang Pornografi."
+  },
+  {
+   "html": "Yolianto, N. K., Priowirjanto, E. S., &amp; Putri, N. S. (2025). Pertanggungjawaban Hukum Penyelenggara Sistem Elektronik User Generated Content terhadap Penyebaran Iklan Judi Online Berdasarkan Ketentuan Hukum Siber di Indonesia. <em>Aktivisme: Jurnal Ilmu Pendidikan, Politik dan Sosial Indonesia</em>, 2(4), 1–17. <em>https://doi.org/10.62383/aktivisme.v2i4.1249</em>"
+  }
+ ],
+ "citation": "Syarifudin, R. (2026). Tanggung jawab etis profesional TI dan platform digital dalam menekan konten ilegal: Sintesis kajian pornografi, kesusilaan, dan promosi judi online. Etika Digital."
+}
